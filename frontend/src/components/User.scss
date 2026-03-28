@@ -1,0 +1,96 @@
+﻿
+.userprofil {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  width: min(90vw, 52rem);
+  padding: 5rem 4.8rem;
+  background: linear-gradient(160deg, var(--color-surface) 0%, rgba(30, 42, 53, 0.95) 100%);
+  border: 1px solid rgba(98, 146, 158, 0.2);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  margin: 0 auto;
+  .userprofil__avatar {
+    width: 8rem;
+    height: 8rem;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-display);
+    font-size: 3rem;
+    color: var(--color-dark);
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+  h2 {
+    font-size: 3rem;
+    color: var(--color-light);
+    text-align: center;
+    margin-bottom: -0.8rem;
+  }
+  p {
+    font-size: 1.5rem;
+    color: var(--color-muted);
+    text-align: center;
+    padding: 0;
+  }
+  hr {
+    width: 100%;
+    border: none;
+    border-top: 1px solid rgba(98, 146, 158, 0.15);
+  }
+  button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    padding: 1.2rem 3rem;
+    font-family: var(--font-sans);
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    color: var(--color-light);
+    background-color: var(--color-primary);
+    border: 1.5px solid transparent;
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    box-shadow: var(--shadow-btn);
+    transition:
+      background-color var(--transition),
+      color var(--transition),
+      border-color var(--transition),
+      transform var(--transition);
+
+    &:hover {
+      background-color: transparent;
+      border-color: var(--color-primary);
+      color: var(--color-primary);
+      transform: translateY(-2px);
+    }
+
+    &:active {
+      transform: translateY(0);
+    }
+    &.btn--danger {
+      background-color: transparent;
+      border-color: var(--color-error);
+      color: var(--color-error);
+
+      &:hover {
+        background-color: var(--color-error);
+        color: var(--color-light);
+      }
+    }
+  }
+  .userprofil__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.2rem;
+    justify-content: center;
+    width: 100%;
+  }
+}
+

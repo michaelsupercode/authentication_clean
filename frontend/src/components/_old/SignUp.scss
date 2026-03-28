@@ -1,0 +1,50 @@
+.signup {
+    background-color: #C6C5B9;
+    display: inline-block;
+    padding: 5vh 0 7vh 0;
+    border-radius: 15px;
+    margin-left: 4vw;
+    margin-right: 4vw;
+
+    label {
+        font-size: 3rem;
+        font-weight: 600;
+        padding: 2vh 0;
+        color: #FDFDFF;
+        display: block;
+    }
+
+    input {
+        display: block;
+        margin: 0 auto;
+        padding: 1vh 8vw;
+        border-radius: 10px;
+    }
+
+    button {
+        margin: 3vh 0;
+        color: #FDFDFF;
+        padding: 0.5vh 2vw;
+        font-size: 3rem;
+        font-weight: 600;
+        border-radius: 10px;
+        background-color: #393D3F;
+        border: none;
+
+        &:hover {
+            color: #393D3F;
+            background-color: #FDFDFF;
+        }
+    }
+
+    a {
+        padding: 1vh 2vw;
+        margin-left: 9vw;
+        margin-right: 9vw;
+    }
+}
+
+.error {
+    font-size: 2rem;
+    padding-top: 2vh;
+}

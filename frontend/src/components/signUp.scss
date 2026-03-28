@@ -1,0 +1,111 @@
+﻿
+.signup {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.8rem;
+  width: min(90vw, 50rem);   
+  padding: 5rem 4.8rem 4rem;
+  background: linear-gradient(160deg, var(--color-surface) 0%, rgba(30, 42, 53, 0.95) 100%);
+  border: 1px solid rgba(200, 169, 110, 0.18); 
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  margin: 0 auto;
+  h2 {
+    font-size: 3.2rem;
+    margin-bottom: 0.4rem;
+    color: var(--color-accent);
+  }
+  label {
+    display: block;
+    width: 100%;
+    font-size: 1.3rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--color-muted);
+    padding: 1.4rem 0 0.5rem;
+  }
+  input {
+    display: block;
+    width: 100%;
+    padding: 1.2rem 1.6rem;
+    border-radius: var(--radius-sm);
+    border: 1.5px solid rgba(200, 169, 110, 0.25);
+    background-color: rgba(26, 37, 48, 0.8);
+    color: var(--color-light);
+    font-family: var(--font-sans);
+    font-size: 1.6rem;
+    transition:
+      border-color var(--transition),
+      box-shadow var(--transition);
+    outline: none;
+
+    &::placeholder {
+      color: rgba(143, 163, 177, 0.5);
+    }
+
+    &:focus {
+      border-color: var(--color-accent);
+      box-shadow: 0 0 0 3px rgba(200, 169, 110, 0.14);
+    }
+  }
+  button {
+    display: block;
+    width: 100%;
+    margin-top: 2rem;
+    padding: 1.4rem 2.4rem;
+    font-family: var(--font-sans);
+    font-size: 1.6rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    color: var(--color-dark);
+    background-color: var(--color-accent);    
+    border: none;
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    box-shadow: 0 4px 14px rgba(200, 169, 110, 0.28);
+    transition:
+      background-color var(--transition),
+      transform var(--transition),
+      box-shadow var(--transition);
+
+    &:hover {
+      background-color: #b8944f;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 22px rgba(200, 169, 110, 0.38);
+    }
+
+    &:active {
+      transform: translateY(0);
+    }
+  }
+  a {
+    display: inline-block;
+    font-size: 1.4rem;
+    font-weight: 500;
+    color: var(--color-muted);
+    padding: 0.6rem 1rem;
+    transition: color var(--transition);
+
+    &:hover {
+      color: var(--color-accent);
+    }
+  }
+
+  .signup__links {
+    display: flex;
+    gap: 0.4rem;
+    margin-top: 0.8rem;
+  }
+}
+.error {
+  width: min(90vw, 50rem);
+  margin: 0.8rem auto 0;
+  font-size: 1.4rem;
+  color: var(--color-error);
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+}
+
